@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Compêndio de Botica Caseira — Edição Portugal 2.0. 30 preparações tradicionais em gramas e mililitros calibradas pelas monografias europeias (EMA/HMPC). Edição Essencial (€ 9,90) e Edição Completa (€ 19,90)." />
+  <title>Compêndio de Botica Caseira — Edição Portugal 2.0 (PT-PT)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23223D30'/%3E%3Crect x='4' y='4' width='56' height='56' rx='10' fill='none' stroke='%23C49A45' stroke-width='2.5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23FBF8F1'%3EB%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- META PIXEL (Opcional: descomente e substitua SEU_PIXEL_ID quando configurar os anúncios)
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'SEU_PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  -->
+
+  <style>
+    :root {
+      --cream: #FBF8F1;
+      --card: #FFFDF9;
+      --alt: #F3EDE0;
+      --green: #223D30;
+      --green-mid: #325443;
+      --green-dark: #162920;
+      --gold: #C49A45;
+      --gold-soft: #FAF3E3;
+      --terracotta: #A84632;
+      --terracotta-bg: #FDF2EF;
+      --ink: #242926;
+      --muted: #58615C;
+      --border: #DFD5C3;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: var(--green);
+      line-height: 1.15;
+    }
+    img { max-width: 100%; display: block; }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+    /* Topbar */
+    .topbar {
+      background: var(--green);
+      color: var(--cream);
+      text-align: center;
+      padding: 9px 14px;
+      font-size: 0.82rem;
+      border-bottom: 1px solid rgba(196,154,69,0.45);
+    }
+    .topbar span { color: #EED496; font-weight: 600; }
+
+    /* Dobra 1 — Hero Mobile-First (Sem botão de checkout prematuro) */
+    .hero {
+      padding: 40px 0 54px;
+      border-bottom: 1px solid var(--border);
+      background: radial-gradient(circle at top, #F1E9D8 0%, var(--cream) 68%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 34px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(34,61,48,0.08);
+      color: var(--green);
+      border: 1px solid rgba(34,61,48,0.22);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.3vw, 2.95rem);
+      margin-bottom: 14px;
+      letter-spacing: -0.01em;
+    }
+    .hero-lead {
+      color: var(--muted);
+      font-size: 0.99rem;
+      margin-bottom: 20px;
+    }
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .trust-chip {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--green);
+    }
+    .soft-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--green);
+      font-weight: 700;
+      font-size: 0.94rem;
+      text-decoration: none;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 3px;
+      transition: opacity 0.15s ease;
+    }
+    .soft-link:hover { opacity: 0.8; }
+
+    .hero-visual {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 18px 40px rgba(34,61,48,0.1);
+    }
+    .hero-cover-frame {
+      background: var(--alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+    .hero-cover-img {
+      width: 220px;
+      border-radius: 6px;
+      border: 1px solid #D5C9B4;
+      box-shadow: 10px 14px 26px rgba(22,41,32,0.22);
+    }
+    .hero-visual small {
+      color: var(--muted);
+      font-size: 0.82rem;
+      display: block;
+    }
+
+    /* Sections */
+    section { padding: 56px 0; }
+    .section-alt {
+      background: var(--alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .section-head {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 32px;
+    }
+    .kicker {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 6px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.8rem, 3.6vw, 2.45rem);
+      margin-bottom: 8px;
+    }
+    .section-head p { color: var(--muted); font-size: 0.96rem; }
+
+    /* Dobra 2 — Para Quem É */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .fit-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--gold);
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+    .fit-card strong {
+      display: block;
+      color: var(--green);
+      font-size: 0.96rem;
+      margin-bottom: 4px;
+    }
+    .fit-card p { font-size: 0.89rem; color: var(--muted); }
+
+    /* Dobra 3 — Galeria Real das Páginas do PDF */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .page-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      text-align: left;
+      padding: 0;
+      font-family: inherit;
+    }
+    .page-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px rgba(34,61,48,0.12);
+    }
+    .page-card img {
+      width: 100%;
+      aspect-ratio: 210 / 297;
+      object-fit: cover;
+      border-bottom: 1px solid var(--border);
+    }
+    .page-card-cap {
+      padding: 10px 12px;
+    }
+    .page-card-cap strong {
+      display: block;
+      font-size: 0.83rem;
+      color: var(--green);
+      margin-bottom: 2px;
+    }
+    .page-card-cap span {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* Amostra Real da Ficha 01 */
+    .sample-sheet {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--green);
+      border-radius: 12px;
+      padding: 26px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 26px rgba(34,61,48,0.05);
+    }
+    .sample-pills { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0 14px; }
+    .sample-pill {
+      background: #E7EFEA;
+      color: var(--green);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 4px;
+    }
+    .sample-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 12px 0;
+    }
+    .sample-box {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 0.88rem;
+    }
+    .sample-box strong {
+      color: var(--green);
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
+    }
+    .gold-note {
+      background: var(--gold-soft);
+      border-left: 4px solid var(--gold);
+      padding: 10px 14px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 10px;
+      font-size: 0.88rem;
+    }
+    .terracotta-alert {
+      background: var(--terracotta-bg);
+      border: 1px solid #DFB0A4;
+      border-left: 4px solid var(--terracotta);
+      padding: 11px 14px;
+      border-radius: 6px;
+      margin-top: 10px;
+      font-size: 0.87rem;
+    }
+    .terracotta-alert strong { color: var(--terracotta); }
+
+    /* Vídeo Opcional (VSL preservada sem travar o topo) */
+    .video-optional {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .video-optional-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .vsl-wrapper {
+      background: var(--green);
+      border-radius: 12px;
+      padding: 8px;
+      border: 1px solid rgba(196,154,69,0.5);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .vsl-frame {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #102019;
+      border-radius: 7px;
+      overflow: hidden;
+    }
+    .vsl-frame video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .vsl-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16,32,25,0.22) 0%, rgba(16,32,25,0.72) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--cream);
+      text-align: center;
+      padding: 14px;
+      cursor: pointer;
+      transition: opacity 0.25s ease;
+    }
+    .vsl-overlay.hidden { opacity: 0; pointer-events: none; }
+    .play-btn {
+      width: 64px;
+      height: 64px;
+      min-width: 64px;
+      min-height: 64px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--green-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      padding-left: 4px;
+      margin-bottom: 8px;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+    }
+
+    /* Dobra 4 — Provas & Avaliações ANTES do Preço */
+    .proof-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 26px;
+    }
+    .photo-card {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--card);
+      box-shadow: 0 12px 28px rgba(34,61,48,0.08);
+    }
+    .photo-caption {
+      padding: 10px 14px;
+      font-size: 0.81rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    .rigor-grid {
+      display: grid;
+      gap: 12px;
+    }
+    .rigor-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.88rem;
+    }
+    .rigor-item strong { color: var(--green); display: block; margin-bottom: 3px; }
+    .rigor-item p { color: var(--muted); }
+
+    .reviews-box {
+      background: var(--card);
+      border: 1.5px dashed var(--gold);
+      border-radius: 12px;
+      padding: 22px 24px;
+      text-align: center;
+    }
+    .reviews-box strong { color: var(--green); display: block; font-size: 1rem; margin-bottom: 6px; }
+    .reviews-box p { font-size: 0.89rem; color: var(--muted); max-width: 640px; margin: 0 auto; }
+
+    /* Dobra 5 — Tabela de Ancoragem de 2 Planos (€ 9,90 vs € 19,90) */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: 0.94fr 1.06fr;
+      gap: 24px;
+      align-items: stretch;
+      margin-top: 16px;
+    }
+    .plan-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .plan-card.featured {
+      border: 2.5px solid var(--gold);
+      box-shadow: 0 20px 44px rgba(34,61,48,0.13);
+      position: relative;
+    }
+    .ribbon {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: var(--green-dark);
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 5px 16px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+    .plan-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    .plan-card.featured .plan-tag { color: var(--terracotta); }
+    .plan-title { font-size: 1.65rem; margin: 4px 0 4px; }
+    .plan-sub { font-size: 0.84rem; color: var(--muted); }
+    .plan-price {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 3.35rem;
+      font-weight: 700;
+      color: var(--green);
+      line-height: 1;
+      margin: 14px 0 4px;
+    }
+    .plan-note { font-size: 0.79rem; color: var(--muted); margin-bottom: 14px; }
+    .plan-list {
+      list-style: none;
+      margin: 12px 0 22px;
+      font-size: 0.88rem;
+    }
+    .plan-list li {
+      padding: 7px 0 7px 22px;
+      border-bottom: 1px dotted var(--border);
+      position: relative;
+    }
+    .plan-list li:last-child { border-bottom: none; }
+    .plan-list li.ok::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--green-mid);
+      font-weight: 700;
+    }
+    .plan-list li.no {
+      color: #979E9A;
+      text-decoration: line-through;
+    }
+    .plan-list li.no::before {
+      content: "✕";
+      position: absolute;
+      left: 0;
+      color: #B4ABA0;
+      font-weight: 600;
+    }
+
+    .btn-basic {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 14px 18px;
+      border-radius: 10px;
+      border: 1.5px solid var(--green);
+      background: transparent;
+      color: var(--green);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.96rem;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .btn-basic:hover { background: var(--green); color: #FFF; }
+
+    .btn-pro {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 16px 20px;
+      border-radius: 10px;
+      background: var(--green);
+      color: #FFFFFF;
+      border: 1.5px solid var(--gold);
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1.03rem;
+      box-shadow: 0 10px 24px rgba(34,61,48,0.22);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-pro:hover { background: var(--green-mid); transform: translateY(-2px); }
+
+    .payment-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 22px;
+    }
+    .pay-pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--green);
+    }
+
+    /* Garantia 14 Dias */
+    .guarantee-box {
+      margin-top: 28px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 26px;
+      display: grid;
+      grid-template-columns: 132px 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+    .guarantee-seal {
+      width: 132px;
+      height: 132px;
+      object-fit: contain;
+      border-radius: 50%;
+      margin: 0 auto;
+    }
+    .guarantee-box h3 { font-size: 1.5rem; margin-bottom: 6px; }
+    .guarantee-box p { font-size: 0.9rem; color: var(--muted); }
+
+    /* FAQ */
+    .faq-item {
+      max-width: 780px;
+      margin: 0 auto 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 15px 20px;
+    }
+    .faq-item summary {
+      font-weight: 600;
+      color: var(--green);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .faq-item summary::after { content: "+"; font-size: 1.25rem; color: var(--gold); font-weight: 700; }
+    .faq-item[open] summary::after { content: "−"; }
+    .faq-item p { margin-top: 9px; font-size: 0.9rem; color: var(--muted); }
+
+    /* Footer */
+    footer {
+      background: var(--green-dark);
+      color: #D7D0BF;
+      padding: 40px 0 76px;
+      font-size: 0.83rem;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin: 12px 0;
+    }
+    .footer-links button {
+      background: none;
+      border: none;
+      color: #EED496;
+      text-decoration: underline;
+      cursor: pointer;
+      font-size: 0.83rem;
+      font-family: inherit;
+    }
+
+    /* Cookie Banner */
+    .cookie-banner {
+      position: fixed;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      max-width: 920px;
+      margin: 0 auto;
+      background: #14261E;
+      color: var(--cream);
+      padding: 13px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--gold);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.82rem;
+      z-index: 999;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    }
+    .cookie-actions { display: flex; gap: 8px; flex-shrink: 0; }
+    .cookie-btn {
+      background: var(--gold);
+      color: #14261E;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.81rem;
+    }
+    .cookie-btn-ghost {
+      background: transparent;
+      color: var(--cream);
+      border: 1px solid rgba(251,248,241,0.35);
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.81rem;
+    }
+
+    /* Modals & Lightbox */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(16,32,25,0.74);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 1200;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--card);
+      border: 1px solid var(--gold);
+      border-radius: 14px;
+      max-width: 660px;
+      width: 100%;
+      max-height: 86vh;
+      overflow-y: auto;
+      padding: 26px 28px;
+      position: relative;
+    }
+    .modal-card.lightbox-card {
+      max-width: 560px;
+      padding: 16px;
+      text-align: center;
+    }
+    .modal-card.lightbox-card img {
+      margin: 0 auto;
+      max-height: 74vh;
+      width: auto;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+    .modal-card h3 { font-size: 1.6rem; margin-bottom: 10px; }
+    .modal-card p { font-size: 0.89rem; color: var(--muted); margin-bottom: 9px; }
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      background: var(--alt);
+      border: 1px solid var(--border);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.15rem;
+      color: var(--green);
+      font-weight: 700;
+      z-index: 2;
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid, .grid-2, .sample-cols, .proof-split, .plans-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .guarantee-box { grid-template-columns: 1fr; text-align: center; }
+      .cookie-banner { flex-direction: column; align-items: stretch; text-align: center; }
+      .hero { padding: 28px 0 40px; }
+      section { padding: 42px 0; }
+    }
+    @media (max-width: 520px) {
+      .play-btn { width: 52px; height: 52px; min-width: 52px; min-height: 52px; font-size: 1.25rem; margin-bottom: 6px; }
+      .vsl-overlay { padding: 10px; }
+      .vsl-overlay strong { font-size: 0.9rem !important; }
+      .vsl-overlay small { font-size: 0.74rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    Edição Portugal 2.0 (PT-PT) &bull; <span>Descarregamento Digital Imediato em PDF</span> &bull; MB WAY, Multibanco ou Cartão
+  </div>
+
+  <!-- DOBRA 1: HERO VISUAL MOBILE-FIRST (SEM BOTÃO DE CHECKOUT PREMATURO) -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Manual Visual &amp; Técnico &bull; Portugal (PT-PT)</span>
+        <h1>30 Preparações Tradicionais de Botica com Medidas Exatas Para a Sua Cozinha em Portugal.</h1>
+        <p class="hero-lead">Infusões tapadas, decocções de raízes, xaropes abaixo dos 40 °C, tinturas 1:5 e cuidados externos calibrados pelas monografias europeias (EMA/HMPC) — com tabela de nomes botânicos e onde comprar em Portugal.</p>
+        <div class="trust-strip">
+          <span class="trust-chip">30 Fichas em g e ml</span>
+          <span class="trust-chip">PT-PT (AO90)</span>
+          <span class="trust-chip">EMA/HMPC 2024</span>
+          <span class="trust-chip">Garantia 14 Dias</span>
+        </div>
+        <a href="#interior" class="soft-link">Ver páginas reais por dentro &darr;</a>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-cover-frame">
+          <img class="hero-cover-img" src="assets/capa.jpg" alt="Capa oficial do Compêndio de Botica Caseira — Edição Portugal 2.0" />
+        </div>
+        <small>PDF A4 de alta resolução para consultar no telemóvel, tablet ou imprimir em casa.</small>
+      </div>
+    </div>
+  </header>
+
+  <!-- DOBRA 2: PARA QUEM É (COPY SEGURA PARA META ADS) -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Método de Bancada vs. Receitas Soltas</span>
+        <h2>Este Compêndio Foi Feito Para Si Se…</h2>
+        <p>Esqueça receitas vagas da internet com «um punhado de folhas» ou nomes de plantas que ninguém reconhece nas ervanárias em Portugal.</p>
+      </div>
+      <div class="grid-2">
+        <div class="fit-card">
+          <strong>Quer deixar as saquetas sem aroma e dominar a técnica correta</strong>
+          <p>Saber exatamente quando fazer infusão tapada (8–10 min), decocção branda de raízes, maceração a frio e respeitar a regra dos 40 °C do mel.</p>
+        </div>
+        <div class="fit-card">
+          <strong>Procura preparações tradicionais para os meses frios em Portugal</strong>
+          <p>Xaropes de mel, gengibre e própolis, tomilho, oximel tradicional, gargarejo oromucoso de salva e bálsamo peitoral sem óleos essenciais agressivos.</p>
+        </div>
+        <div class="fit-card">
+          <strong>Valoriza rigor em gramas, mililitros e segurança clara</strong>
+          <p>Cada ficha destaca a conservação orientativa, a forma de preparação passo a passo e as contraindicações calibradas na Europa.</p>
+        </div>
+        <div class="fit-card">
+          <strong>Vive em Portugal e quer comprar sem perder tempo</strong>
+          <p>Identificação científica em latim + correspondência PT-BR &harr; PT-PT + mapa exato de compra (Continente, Pingo Doce, Mercadona, Celeiro, ervanárias e farmácias).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOBRA 3: VEJA O GUIA POR DENTRO (GALERIA REAL + AMOSTRA FICHA 01 + VÍDEO OPCIONAL) -->
+  <section class="section-alt" id="interior">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Prévia Real do PDF</span>
+        <h2>Veja o Compêndio Por Dentro Antes de Escolher</h2>
+        <p>Toque em qualquer página abaixo para ampliar e verificar o acabamento editorial real do ficheiro que vai receber.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <button type="button" class="page-card" onclick="openLightbox('assets/previa-ficha-01.jpg', 'Página 15 — Ficha N.º 01 (Padrão-Ouro de 9 Pontos)')">
+          <img src="assets/previa-ficha-01.jpg" alt="Prévia real da página 15 do PDF: Ficha N.º 01 Infusão de Camomila Tapada" />
+          <div class="page-card-cap">
+            <strong>Ficha N.º 01 (9 Pontos)</strong>
+            <span>Pág. 15 &middot; Toque para ampliar</span>
+          </div>
+        </button>
+
+        <button type="button" class="page-card" onclick="openLightbox('assets/previa-equivalencias.jpg', 'Página 48 — Tabela de Equivalência Botânica PT-BR ↔ PT-PT (Edição Completa)')">
+          <img src="assets/previa-equivalencias.jpg" alt="Prévia real da página 48 do PDF: Tabela de Equivalência PT-BR para PT-PT" />
+          <div class="page-card-cap">
+            <strong>Tabela PT-BR &harr; PT-PT</strong>
+            <span>Pág. 48 &middot; Edição Completa</span>
+          </div>
+        </button>
+
+        <button type="button" class="page-card" onclick="openLightbox('assets/previa-rotina-7-dias.jpg', 'Página 52 — Rotina Prática Guiada de 7 Dias (Edição Completa)')">
+          <img src="assets/previa-rotina-7-dias.jpg" alt="Prévia real da página 52 do PDF: Rotina Prática de 7 Dias" />
+          <div class="page-card-cap">
+            <strong>Rotina de 7 Dias</strong>
+            <span>Pág. 52 &middot; Edição Completa</span>
+          </div>
+        </button>
+
+        <button type="button" class="page-card" onclick="openLightbox('assets/previa-rotulos-a4.jpg', 'Página 54 — Folha A4 com 8 Rótulos Imprimíveis (Edição Completa)')">
+          <img src="assets/previa-rotulos-a4.jpg" alt="Prévia real da página 54 do PDF: Folha A4 com 8 rótulos recortáveis" />
+          <div class="page-card-cap">
+            <strong>8 Rótulos A4</strong>
+            <span>Pág. 54 &middot; Edição Completa</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- Amostra Real Ficha 01 -->
+      <div class="sample-sheet">
+        <span style="font-size:0.75rem;font-weight:700;color:var(--terracotta);text-transform:uppercase;letter-spacing:0.08em;">Amostra Real &bull; Preparação N.º 01 &bull; Infusão</span>
+        <h3 style="font-size:1.85rem;margin:4px 0 2px;">Infusão de Camomila Tapada</h3>
+        <p style="font-style:italic;color:var(--green-mid);font-family:'Cormorant Garamond',serif;font-size:1.08rem;">Camomila-vulgar (Matricaria recutita L., sin. Chamomilla recutita) &middot; Capítulos florais secos</p>
+        <div class="sample-pills">
+          <span class="sample-pill">Tempo &middot; 10 min</span>
+          <span class="sample-pill">Rende &middot; 1 chávena (200 ml)</span>
+          <span class="sample-pill">Uso interno</span>
+        </div>
+        <p style="font-size:0.9rem;margin-bottom:8px;"><strong>Critério de Qualidade:</strong> Capítulos florais inteiros, centro amarelo vivo e pétalas brancas visíveis, aroma doce a maçã. Evite pó acinzentado oxidado.</p>
+        <div class="sample-cols">
+          <div class="sample-box">
+            <strong>Medidas Exatas</strong>
+            <p>&mdash; 2 g de flores secas (&approx; 1 colher de sopa bem cheia)<br>&mdash; 200 ml de água filtrada</p>
+          </div>
+          <div class="sample-box">
+            <strong>Modo de Preparação</strong>
+            <p>1. Ferver a água e desligar o lume. 2. Verter sobre as flores e <strong>tapar 8–10 min</strong>. 3. Coar (mel apenas &lt; 40 °C).</p>
+          </div>
+        </div>
+        <div class="gold-note"><strong>Nota técnica do boticário:</strong> Tapar a chávena devolve o bisabolol e o camazuleno condensados ao líquido.</div>
+        <div class="terracotta-alert"><strong>&#9888; Cuidados &amp; Contraindicações:</strong> Evitar em alergia a <em>Asteraceae</em>. Anticoagulantes: validar com médico. Mel nunca antes dos 12 meses.</div>
+      </div>
+
+      <!-- Apresentação em Vídeo Opcional (Preserva a VSL 3m38s sem criar atrito no topo) -->
+      <div class="video-optional">
+        <div class="video-optional-head">
+          <div>
+            <span class="kicker" style="margin-bottom:2px;">Apresentação Opcional em Vídeo</span>
+            <h3 style="font-size:1.45rem;">Prefere ver um resumo guiado em vídeo (3m38s)?</h3>
+          </div>
+          <small style="color:var(--muted);">Locução em Português Europeu (PT-PT) com legendas</small>
+        </div>
+        <div class="vsl-wrapper">
+          <div class="vsl-frame" id="vslBox">
+            <!-- Nota: Se alojar no YouTube/Vimeo/PandaVideo, substitua <video> e #vslOverlay pelo <iframe> -->
+            <video id="vslVideo" poster="assets/thumbnail-vsl.jpg" preload="metadata" playsinline>
+              <source src="assets/vsl-botica-portugal.mp4" type="video/mp4" />
+              O seu navegador não suporta reprodução de vídeo HTML5.
+            </video>
+            <div class="vsl-overlay" id="vslOverlay" onclick="playVSL()">
+              <div class="play-btn" aria-label="Reproduzir apresentação">&#9654;</div>
+              <strong style="font-size:1.02rem;">Ver Apresentação do Compêndio (3m38s)</strong>
+              <small style="color:#EED496;margin-top:4px;">Locução PT-PT &middot; Clique para iniciar</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOBRA 4: PROVA DE RIGOR & AVALIAÇÕES VERIFICADAS (ANTES DOS PREÇOS) -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Rigor Científico &amp; Transparência Europeia</span>
+        <h2>Os 3 Blocos e as Referências Oficiais do Manual</h2>
+      </div>
+
+      <div class="proof-split">
+        <div class="photo-card">
+          <img src="assets/preparos-frascos.jpg" alt="Frascos âmbar, almofariz com camomila e funcho e bálsamo artesanal sobre mesa de madeira" />
+          <div class="photo-caption">Bloco I (Digestão &amp; Amargos) &middot; Bloco II (Inverno &amp; Vias Respiratórias) &middot; Bloco III (Calma, Sono &amp; Cuidados Externos).</div>
+        </div>
+
+        <div class="rigor-grid">
+          <div class="rigor-item">
+            <strong>Monografias EMA / HMPC (incl. revisão jan. 2024)</strong>
+            <p>Doses prudentes e atualização sobre o estragol no funcho, uso oromucoso da salva e distinção tópico vs. oral do hipericão.</p>
+          </div>
+          <div class="rigor-item">
+            <strong>Segurança Alimentar EFSA, BfR &amp; NHS</strong>
+            <p>Preferência por canela-do-Ceilão (baixa cumarina), regra dos 40 °C do mel e proibição absoluta de mel a bebés &lt; 12 meses.</p>
+          </div>
+          <div class="rigor-item">
+            <strong>Adaptação 100% ao Mercado de Portugal</strong>
+            <p>Escrito em Português Europeu (AO90) com ingredientes disponíveis no Continente, Pingo Doce, Mercadona, Auchan, Celeiro, ervanárias e farmácias.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- MÓDULO DE AVALIAÇÕES VERIFICADAS POSICIONADO ANTES DA OFERTA -->
+      <div class="reviews-box">
+        <strong>Avaliações de Leitores Verificados (Portugal)</strong>
+        <p>Em conformidade com a Diretiva Europeia (UE) 2019/2161 (Diretiva Omnibus), não publicamos testemunhos fictícios gerados por IA. Esta secção apresenta exclusivamente avaliações reais enviadas por compradores verificados após a descarga do Compêndio.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOBRA 5: ANCORAGEM DE 2 PLANOS (€ 9,90 vs € 19,90) — APENAS 2 BOTÕES DE CHECKOUT NA PÁGINA -->
+  <section class="section-alt" id="planos">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Acesso Digital Imediato &bull; Pagamento Único</span>
+        <h2>Escolha a Edição Mais Adequada Para Si</h2>
+        <p>Sem subscrições nem taxas escondidas. Recebe o PDF no seu e-mail em segundos com 14 dias de garantia europeia.</p>
+      </div>
+
+      <div class="plans-grid">
+        <!-- PLANO 1: ESSENCIAL € 9,90 -->
+        <article class="plan-card">
+          <div>
+            <span class="plan-tag">Plano Essencial</span>
+            <h3 class="plan-title">Guia das 30 Preparações</h3>
+            <p class="plan-sub">Edição Essencial em PDF A4 (48 páginas)</p>
+            <div class="plan-price">€ 9,90</div>
+            <p class="plan-note">Pagamento único &middot; Acesso imediato</p>
+            <ul class="plan-list">
+              <li class="ok">As 30 fichas técnicas completas em PT-PT (9 pontos)</li>
+              <li class="ok">Módulo 1: Protocolo de Extração, Regra 40 °C e Segurança</li>
+              <li class="ok">Índice clicável + Mapa «O Que Usar Quando»</li>
+              <li class="no">Caderno de Campo: Onde Comprar em Portugal</li>
+              <li class="no">Tabela de Equivalência Botânica PT-BR &harr; PT-PT</li>
+              <li class="no">Rotina Guiada de 7 Dias + Lista de Compras Única</li>
+              <li class="no">Folha A4 com 8 Rótulos Imprimíveis</li>
+            </ul>
+          </div>
+          <!-- BOTÃO DE CHECKOUT 1: PLANO ESSENCIAL € 9,90 -->
+          <a href="#planos" data-hotmart="COLE_AQUI_LINK_HOTMART_9_90" onclick="event.preventDefault(); openModal('modalCheckoutAviso')" class="btn-basic" id="checkoutEssencial">Escolher Edição Essencial (€ 9,90)</a>
+        </article>
+
+        <!-- PLANO 2: COMPLETO € 19,90 (ANCORADO COMO MAIS ESCOLHIDO) -->
+        <article class="plan-card featured">
+          <div class="ribbon">Mais Escolhida &bull; Kit Completo Portugal</div>
+          <div>
+            <span class="plan-tag">Edição Completa Portugal 2.0</span>
+            <h3 class="plan-title">Compêndio Integral + Caderno de Campo</h3>
+            <p class="plan-sub">Edição Completa em PDF A4 (56 páginas + Bónus)</p>
+            <div class="plan-price">€ 19,90</div>
+            <p class="plan-note">Pagamento único &middot; Tudo incluído sem extras</p>
+            <ul class="plan-list">
+              <li class="ok"><strong>Tudo da Edição Essencial (Protocolo + 30 Fichas)</strong></li>
+              <li class="ok"><strong>Caderno de Campo: Onde Comprar em Portugal</strong> (Continente, Celeiro, ervanárias e farmácias)</li>
+              <li class="ok"><strong>Tabela de Equivalência PT-BR &harr; PT-PT</strong> (20 plantas com latim)</li>
+              <li class="ok"><strong>Tabela de Incompatibilidades &amp; Conversões Caseiras</strong></li>
+              <li class="ok"><strong>Rotina Guiada de 7 Dias</strong> (&lt; € 40 de bancada)</li>
+              <li class="ok"><strong>Bónus 1:</strong> Lista de Compras Única por canal</li>
+              <li class="ok"><strong>Bónus 2:</strong> Folha A4 com 8 Rótulos Imprimíveis</li>
+            </ul>
+          </div>
+          <!-- BOTÃO DE CHECKOUT 2: EDIÇÃO COMPLETA € 19,90 -->
+          <a href="#planos" data-hotmart="COLE_AQUI_LINK_HOTMART_19_90" onclick="event.preventDefault(); openModal('modalCheckoutAviso')" class="btn-pro" id="checkoutCompleto">Descarregar Edição Completa (€ 19,90)</a>
+        </article>
+      </div>
+
+      <div class="payment-badges">
+        <span class="pay-pill">MB WAY</span>
+        <span class="pay-pill">Multibanco</span>
+        <span class="pay-pill">Visa / Mastercard</span>
+        <span class="pay-pill">Apple Pay</span>
+        <span class="pay-pill">Google Pay</span>
+      </div>
+
+      <!-- GARANTIA EUROPEIA DE 14 DIAS COM SELO REAL -->
+      <div class="guarantee-box">
+        <img class="guarantee-seal" src="assets/selo-14-dias.jpg" alt="Selo oficial de Garantia Europeia Incondicional de 14 Dias" />
+        <div>
+          <h3>Garantia Incondicional de 14 Dias (Legislação Europeia)</h3>
+          <p>Tanto na Edição Essencial (€ 9,90) como na Edição Completa (€ 19,90), dispõe de <strong>14 dias completos</strong> para avaliar o material. Se não ficar satisfeito, basta pedir o reembolso na plataforma ou para <strong>rpgbiel@gmail.com</strong> — devolvemos 100% do valor sem burocracia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOBRA 6: PERGUNTAS FREQUENTES -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Perguntas Frequentes</h2>
+      </div>
+      <details class="faq-item" open>
+        <summary>Qual é a diferença entre a Edição Essencial (€ 9,90) e a Edição Completa (€ 19,90)?</summary>
+        <p>Ambas incluem o Módulo 1 (Protocolo Técnico completo) e todas as 30 fichas de 9 pontos. A Edição Completa (€ 19,90) acrescenta todo o Módulo 5 — Caderno de Campo para Portugal (Tabela PT-BR &harr; PT-PT, Onde Comprar em Portugal, Incompatibilidades, Conversões e Rotina de 7 Dias), a Lista de Compras Única e a Folha A4 com 8 Rótulos Imprimíveis.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Como recebo o PDF após o pagamento?</summary>
+        <p>Logo após a confirmação do pagamento (imediata em MB WAY, cartão, Apple Pay ou Google Pay; após liquidação da referência no Multibanco), recebe automaticamente no seu e-mail o link para descarregar o ficheiro.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Os ingredientes encontram-se facilmente em Portugal?</summary>
+        <p>Sim. Todas as 30 preparações foram selecionadas para Portugal, com identificação botânica em latim e ingredientes encontrados em supermercados (Continente, Pingo Doce, Mercadona, Auchan), lojas Celeiro, ervanárias e farmácias.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Posso ler no telemóvel e imprimir em casa?</summary>
+        <p>Sim. O PDF está paginado em formato A4 de alta resolução com índice clicável para leitura confortável no telemóvel, tablet ou computador, e pronto para impressão doméstica.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Este compêndio substitui medicação ou consulta médica?</summary>
+        <p>Não. O material tem carácter estritamente educativo e informativo sobre tradição botânica doméstica. Não faz diagnósticos nem substitui o acompanhamento de um médico ou farmacêutico.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p style="margin-bottom:12px;"><strong>Aviso Legal (União Europeia):</strong> Material estritamente educativo, cultural e informativo sobre práticas tradicionais de botica doméstica. Não constitui ato médico, diagnóstico, prescrição terapêutica nem substitui consulta médica ou farmacêutica. Regra absoluta: nunca administrar mel a bebés com menos de 12 meses (botulismo infantil); óleos essenciais não são utilizados por via interna; preparados externos nunca se ingerem.</p>
+      <div class="footer-links">
+        <button type="button" onclick="openModal('modalPrivacidade')">Política de Privacidade (RGPD)</button>
+        <button type="button" onclick="openModal('modalTermos')">Termos de Utilização &amp; Reembolso</button>
+        <a href="mailto:rpgbiel@gmail.com" style="color:#EED496;text-decoration:underline;">Suporte: rpgbiel@gmail.com</a>
+      </div>
+      <p style="color:#A7B2AC;">&copy; 2026 Compêndio de Botica Caseira — Edição Portugal 2.0. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- BANNER RGPD -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Aviso de cookies RGPD">
+    <span>Utilizamos apenas cookies estritamente essenciais para o funcionamento seguro desta página, em conformidade com o RGPD (Regulamento UE 2016/679).</span>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-btn-ghost" onclick="openModal('modalPrivacidade')">Saber mais</button>
+      <button type="button" class="cookie-btn" onclick="dismissCookies()">Compreendi</button>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX PRÉVIA DE PÁGINAS DO PDF -->
+  <div class="modal-backdrop" id="modalLightbox" onclick="if(event.target===this) closeModal('modalLightbox')">
+    <div class="modal-card lightbox-card">
+      <button type="button" class="modal-close" onclick="closeModal('modalLightbox')" aria-label="Fechar prévia">&times;</button>
+      <img id="lightboxImg" src="" alt="Prévia ampliada de página do Compêndio" />
+      <p id="lightboxCap" style="margin-top:10px;margin-bottom:0;font-weight:600;color:var(--green);"></p>
+    </div>
+  </div>
+
+  <!-- MODAL PRIVACIDADE (RGPD) -->
+  <div class="modal-backdrop" id="modalPrivacidade" onclick="if(event.target===this) closeModal('modalPrivacidade')">
+    <div class="modal-card">
+      <button type="button" class="modal-close" onclick="closeModal('modalPrivacidade')" aria-label="Fechar">&times;</button>
+      <h3>Política de Privacidade (RGPD)</h3>
+      <p><strong>1. Enquadramento Legal:</strong> Esta página cumpre o Regulamento Geral sobre a Proteção de Dados (Regulamento UE 2016/679 — RGPD) e a legislação portuguesa aplicável.</p>
+      <p><strong>2. Dados Recolhidos:</strong> Esta página informativa não recolhe dados pessoais diretamente. Ao avançar para o checkout na plataforma Hotmart, os dados de faturação e entrega digital são processados de forma encriptada pela plataforma de pagamentos.</p>
+      <p><strong>3. Direitos do Titular:</strong> Os dados fornecidos na compra destinam-se exclusivamente à entrega do produto digital, apoio ao cliente e obrigações fiscais. Pode exercer os seus direitos de acesso, retificação ou apagamento através de <strong>rpgbiel@gmail.com</strong>.</p>
+    </div>
+  </div>
+
+  <!-- MODAL TERMOS DE UTILIZAÇÃO -->
+  <div class="modal-backdrop" id="modalTermos" onclick="if(event.target===this) closeModal('modalTermos')">
+    <div class="modal-card">
+      <button type="button" class="modal-close" onclick="closeModal('modalTermos')" aria-label="Fechar">&times;</button>
+      <h3>Termos de Utilização &amp; Direito de Livre Resolução</h3>
+      <p><strong>1. Produto Digital:</strong> O Compêndio de Botica Caseira — Edição Portugal 2.0 é entregue em formato PDF (Edição Essencial de 48 páginas por € 9,90 ou Edição Completa de 56 páginas por € 19,90) por via eletrónica após confirmação do pagamento único.</p>
+      <p><strong>2. Licença Pessoal:</strong> A compra concede licença individual e intransmissível para utilização pessoal e impressão doméstica, sendo proibida a revenda ou redistribuição pública.</p>
+      <p><strong>3. Garantia Europeia de 14 Dias:</strong> O comprador beneficia de 14 dias de garantia incondicional a contar da data de aquisição, podendo solicitar reembolso integral pela plataforma de pagamento ou por <strong>rpgbiel@gmail.com</strong>.</p>
+      <p><strong>4. Carácter Educativo:</strong> Conteúdo estritamente educativo sobre tradição botânica doméstica. Não substitui diagnóstico nem acompanhamento médico ou farmacêutico.</p>
+    </div>
+  </div>
+
+  <script>
+    function playVSL() {
+      const video = document.getElementById('vslVideo');
+      const overlay = document.getElementById('vslOverlay');
+      if (video && overlay) {
+        video.controls = true;
+        overlay.classList.add('hidden');
+        video.play().catch(() => {});
+      }
+    }
+    const vslVideo = document.getElementById('vslVideo');
+    if (vslVideo) {
+      vslVideo.addEventListener('play', () => {
+        vslVideo.controls = true;
+        const overlay = document.getElementById('vslOverlay');
+        if (overlay) overlay.classList.add('hidden');
+      });
+    }
+    function openLightbox(src, caption) {
+      const img = document.getElementById('lightboxImg');
+      const cap = document.getElementById('lightboxCap');
+      if (img && cap) {
+        img.src = src;
+        cap.textContent = caption;
+        openModal('modalLightbox');
+      }
+    }
+    function dismissCookies() {
+      const b = document.getElementById('cookieBanner');
+      if (b) b.style.display = 'none';
+      try { localStorage.setItem('botica_rgpd_ok', '1'); } catch (e) {}
+    }
+    try {
+      if (localStorage.getItem('botica_rgpd_ok') === '1') {
+        const b = document.getElementById('cookieBanner');
+        if (b) b.style.display = 'none';
+      }
+    } catch (e) {}
+    function openModal(id) {
+      const m = document.getElementById(id);
+      if (m) m.classList.add('open');
+    }
+    function closeModal(id) {
+      const m = document.getElementById(id);
+      if (m) m.classList.remove('open');
+    }
+  </script>
+</body>
+</html>
