@@ -958,7 +958,7 @@
             </ul>
           </div>
           <!-- BOTÃO DE CHECKOUT 1: PLANO ESSENCIAL € 9,90 -->
-          <a href="#planos" data-hotmart="COLE_AQUI_LINK_HOTMART_9_90" onclick="event.preventDefault(); openModal('modalCheckoutAviso')" class="btn-basic" id="checkoutEssencial">Escolher Edição Essencial (€ 9,90)</a>
+          <a href="https://pay.hotmart.com/Q108927104P" class="btn-basic" id="checkoutEssencial">Escolher Edição Essencial (€ 9,90)</a>
         </article>
 
         <!-- PLANO 2: COMPLETO € 19,90 (ANCORADO COMO MAIS ESCOLHIDO) -->
@@ -981,7 +981,7 @@
             </ul>
           </div>
           <!-- BOTÃO DE CHECKOUT 2: EDIÇÃO COMPLETA € 19,90 -->
-          <a href="#planos" data-hotmart="COLE_AQUI_LINK_HOTMART_19_90" onclick="event.preventDefault(); openModal('modalCheckoutAviso')" class="btn-pro" id="checkoutCompleto">Descarregar Edição Completa (€ 19,90)</a>
+          <a href="https://pay.hotmart.com/H108927282S" class="btn-pro" id="checkoutCompleto">Descarregar Edição Completa (€ 19,90)</a>
         </article>
       </div>
 
@@ -1133,6 +1133,36 @@
       const m = document.getElementById(id);
       if (m) m.classList.remove('open');
     }
+    (function setupCheckoutTracking() {
+      const qs = window.location.search;
+      const plans = [
+        { id: 'checkoutEssencial', value: 9.90, name: 'Edicao Essencial' },
+        { id: 'checkoutCompleto', value: 19.90, name: 'Edicao Completa Portugal 2.0' }
+      ];
+      plans.forEach((plan) => {
+        const el = document.getElementById(plan.id);
+        if (!el) return;
+        if (qs && qs.length > 1) {
+          try {
+            const url = new URL(el.href);
+            const incoming = new URLSearchParams(qs);
+            incoming.forEach((v, k) => {
+              if (!url.searchParams.has(k)) url.searchParams.set(k, v);
+            });
+            el.href = url.toString();
+          } catch (e) {}
+        }
+        el.addEventListener('click', () => {
+          if (typeof fbq === 'function') {
+            fbq('track', 'InitiateCheckout', {
+              content_name: plan.name,
+              value: plan.value,
+              currency: 'EUR'
+            });
+          }
+        });
+      });
+    })();
   </script>
 </body>
 </html>
