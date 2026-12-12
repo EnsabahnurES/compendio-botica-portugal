@@ -4,11 +4,53 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Compêndio de Botica Caseira — Edição Portugal 2.0. 30 preparações tradicionais em gramas e mililitros calibradas pelas monografias europeias (EMA/HMPC). Edição Essencial (€ 9,90) e Edição Completa (€ 19,90)." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://botica-portugal.pages.dev/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:site_name" content="Compêndio de Botica Caseira — Portugal" />
+  <meta property="og:url" content="https://botica-portugal.pages.dev/" />
+  <meta property="og:title" content="Compêndio de Botica Caseira — Edição Portugal 2.0 (PT-PT)" />
+  <meta property="og:description" content="30 preparações tradicionais de botica em gramas e mililitros calibradas pelas monografias europeias (EMA/HMPC). PDF imediato desde € 9,90 com MB WAY e Multibanco." />
+  <meta property="og:image" content="https://botica-portugal.pages.dev/assets/capa.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Compêndio de Botica Caseira — Edição Portugal 2.0 (PT-PT)" />
+  <meta name="twitter:description" content="30 preparações tradicionais de botica em gramas e mililitros, adaptadas a Portugal (PT-PT). Desde € 9,90." />
+  <meta name="twitter:image" content="https://botica-portugal.pages.dev/assets/capa.jpg" />
   <title>Compêndio de Botica Caseira — Edição Portugal 2.0 (PT-PT)</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23223D30'/%3E%3Crect x='4' y='4' width='56' height='56' rx='10' fill='none' stroke='%23C49A45' stroke-width='2.5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23FBF8F1'%3EB%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Compêndio de Botica Caseira — Edição Portugal 2.0",
+    "inLanguage": "pt-PT",
+    "bookFormat": "https://schema.org/EBook",
+    "image": "https://botica-portugal.pages.dev/assets/capa.jpg",
+    "description": "Manual prático com 30 preparações tradicionais de botica em gramas e mililitros calibradas pelas monografias europeias (EMA/HMPC), adaptado a Portugal.",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Edição Essencial (48 páginas em PDF)",
+        "price": "9.90",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pay.hotmart.com/Q108927104P"
+      },
+      {
+        "@type": "Offer",
+        "name": "Edição Completa Portugal 2.0 (56 páginas em PDF + Bónus)",
+        "price": "19.90",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://pay.hotmart.com/H108927282S"
+      }
+    ]
+  }
+  </script>
 
   <!-- META PIXEL (Pixel Botica Portugal) -->
   <script>
@@ -721,13 +763,147 @@
       z-index: 2;
     }
 
+    /* Hero & Section CTAs */
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px 20px;
+      margin-bottom: 12px;
+    }
+    .btn-hero {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--green);
+      color: #FFFFFF;
+      border: 1.5px solid var(--gold);
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      box-shadow: 0 10px 24px rgba(34,61,48,0.2);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-hero:hover { background: var(--green-mid); transform: translateY(-2px); }
+    .hero-micro {
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: block;
+    }
+    .section-cta {
+      text-align: center;
+      margin-top: 28px;
+    }
+    .section-cta small {
+      display: block;
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Bloco de Confiança & Transparência Editorial (3 Pilares) */
+    .trust-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .trust-pillar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--gold);
+      border-radius: 12px;
+      padding: 18px 18px 16px;
+    }
+    .trust-pillar strong {
+      display: block;
+      color: var(--green);
+      font-size: 0.94rem;
+      margin-bottom: 5px;
+    }
+    .trust-pillar p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* Refinamentos nos Cards de Preço */
+    .plan-delta {
+      display: inline-block;
+      background: var(--gold-soft);
+      color: var(--green-dark);
+      border: 1px solid rgba(196,154,69,0.55);
+      border-radius: 6px;
+      padding: 5px 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+    .btn-note {
+      display: block;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    /* Barra Fixa Discreta no Telemóvel */
+    .sticky-cta {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(22, 41, 32, 0.97);
+      backdrop-filter: blur(8px);
+      color: var(--cream);
+      border-top: 1.5px solid var(--gold);
+      padding: 10px 14px;
+      z-index: 950;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 -8px 24px rgba(0,0,0,0.22);
+    }
+    .sticky-cta.visible { display: flex; }
+    .sticky-cta-info strong {
+      display: block;
+      font-size: 0.86rem;
+      color: #FFFFFF;
+      line-height: 1.2;
+    }
+    .sticky-cta-info span {
+      font-size: 0.75rem;
+      color: #EED496;
+    }
+    .sticky-cta-btn {
+      background: var(--gold);
+      color: var(--green-dark);
+      font-weight: 800;
+      font-size: 0.84rem;
+      padding: 10px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
     @media (max-width: 820px) {
-      .hero-grid, .grid-2, .sample-cols, .proof-split, .plans-grid { grid-template-columns: 1fr; }
+      .hero-grid, .grid-2, .sample-cols, .proof-split, .plans-grid, .trust-pillars { grid-template-columns: 1fr; }
       .gallery-grid { grid-template-columns: 1fr 1fr; }
       .guarantee-box { grid-template-columns: 1fr; text-align: center; }
       .cookie-banner { flex-direction: column; align-items: stretch; text-align: center; }
       .hero { padding: 28px 0 40px; }
       section { padding: 42px 0; }
+      .hero-actions { flex-direction: column; align-items: stretch; gap: 12px; }
+      .btn-hero { width: 100%; }
+      .soft-link { align-self: center; }
+      .plan-card.featured { order: -1; }
+    }
+    @media (min-width: 821px) {
+      .sticky-cta { display: none !important; }
     }
     @media (max-width: 520px) {
       .play-btn { width: 52px; height: 52px; min-width: 52px; min-height: 52px; font-size: 1.25rem; margin-bottom: 6px; }
@@ -742,8 +918,8 @@
     Edição Portugal 2.0 (PT-PT) &bull; <span>Descarregamento Digital Imediato em PDF</span> &bull; MB WAY, Multibanco ou Cartão
   </div>
 
-  <!-- DOBRA 1: HERO VISUAL MOBILE-FIRST (SEM BOTÃO DE CHECKOUT PREMATURO) -->
-  <header class="hero">
+  <!-- DOBRA 1: HERO VISUAL MOBILE-FIRST -->
+  <header class="hero" id="topo">
     <div class="container hero-grid">
       <div>
         <span class="badge">Manual Visual &amp; Técnico &bull; Portugal (PT-PT)</span>
@@ -755,12 +931,16 @@
           <span class="trust-chip">EMA/HMPC 2024</span>
           <span class="trust-chip">Garantia 14 Dias</span>
         </div>
-        <a href="#interior" class="soft-link">Ver páginas reais por dentro &darr;</a>
+        <div class="hero-actions">
+          <a href="#planos" class="btn-hero">Escolher a Minha Edição (desde € 9,90) &darr;</a>
+          <a href="#interior" class="soft-link">Ver páginas reais por dentro &darr;</a>
+        </div>
+        <span class="hero-micro">Descarregamento imediato em PDF &bull; MB WAY, Multibanco ou Cartão &bull; Pagamento único</span>
       </div>
 
       <div class="hero-visual">
         <div class="hero-cover-frame">
-          <img class="hero-cover-img" src="assets/capa.jpg" alt="Capa oficial do Compêndio de Botica Caseira — Edição Portugal 2.0" />
+          <img class="hero-cover-img" src="assets/capa.jpg" fetchpriority="high" decoding="async" alt="Capa oficial do Compêndio de Botica Caseira — Edição Portugal 2.0" />
         </div>
         <small>PDF A4 de alta resolução para consultar no telemóvel, tablet ou imprimir em casa.</small>
       </div>
@@ -807,7 +987,7 @@
 
       <div class="gallery-grid">
         <button type="button" class="page-card" onclick="openLightbox('assets/previa-ficha-01.jpg', 'Página 15 — Ficha N.º 01 (Padrão-Ouro de 9 Pontos)')">
-          <img src="assets/previa-ficha-01.jpg" alt="Prévia real da página 15 do PDF: Ficha N.º 01 Infusão de Camomila Tapada" />
+          <img src="assets/previa-ficha-01.jpg" loading="lazy" decoding="async" alt="Prévia real da página 15 do PDF: Ficha N.º 01 Infusão de Camomila Tapada" />
           <div class="page-card-cap">
             <strong>Ficha N.º 01 (9 Pontos)</strong>
             <span>Pág. 15 &middot; Toque para ampliar</span>
@@ -815,7 +995,7 @@
         </button>
 
         <button type="button" class="page-card" onclick="openLightbox('assets/previa-equivalencias.jpg', 'Página 48 — Tabela de Equivalência Botânica PT-BR ↔ PT-PT (Edição Completa)')">
-          <img src="assets/previa-equivalencias.jpg" alt="Prévia real da página 48 do PDF: Tabela de Equivalência PT-BR para PT-PT" />
+          <img src="assets/previa-equivalencias.jpg" loading="lazy" decoding="async" alt="Prévia real da página 48 do PDF: Tabela de Equivalência PT-BR para PT-PT" />
           <div class="page-card-cap">
             <strong>Tabela PT-BR &harr; PT-PT</strong>
             <span>Pág. 48 &middot; Edição Completa</span>
@@ -823,7 +1003,7 @@
         </button>
 
         <button type="button" class="page-card" onclick="openLightbox('assets/previa-rotina-7-dias.jpg', 'Página 52 — Rotina Prática Guiada de 7 Dias (Edição Completa)')">
-          <img src="assets/previa-rotina-7-dias.jpg" alt="Prévia real da página 52 do PDF: Rotina Prática de 7 Dias" />
+          <img src="assets/previa-rotina-7-dias.jpg" loading="lazy" decoding="async" alt="Prévia real da página 52 do PDF: Rotina Prática de 7 Dias" />
           <div class="page-card-cap">
             <strong>Rotina de 7 Dias</strong>
             <span>Pág. 52 &middot; Edição Completa</span>
@@ -831,7 +1011,7 @@
         </button>
 
         <button type="button" class="page-card" onclick="openLightbox('assets/previa-rotulos-a4.jpg', 'Página 54 — Folha A4 com 8 Rótulos Imprimíveis (Edição Completa)')">
-          <img src="assets/previa-rotulos-a4.jpg" alt="Prévia real da página 54 do PDF: Folha A4 com 8 rótulos recortáveis" />
+          <img src="assets/previa-rotulos-a4.jpg" loading="lazy" decoding="async" alt="Prévia real da página 54 do PDF: Folha A4 com 8 rótulos recortáveis" />
           <div class="page-card-cap">
             <strong>8 Rótulos A4</strong>
             <span>Pág. 54 &middot; Edição Completa</span>
@@ -888,10 +1068,15 @@
           </div>
         </div>
       </div>
+
+      <div class="section-cta">
+        <a href="#planos" class="btn-hero">Ver as 2 Edições e Descarregar Agora &darr;</a>
+        <small>Edição Essencial (€ 9,90) ou Edição Completa (€ 19,90) &bull; Garantia Europeia de 14 Dias</small>
+      </div>
     </div>
   </section>
 
-  <!-- DOBRA 4: PROVA DE RIGOR & AVALIAÇÕES VERIFICADAS (ANTES DOS PREÇOS) -->
+  <!-- DOBRA 4: PROVA DE RIGOR & TRANSPARÊNCIA EDITORIAL (ANTES DOS PREÇOS) -->
   <section>
     <div class="container">
       <div class="section-head">
@@ -901,7 +1086,7 @@
 
       <div class="proof-split">
         <div class="photo-card">
-          <img src="assets/preparos-frascos.jpg" alt="Frascos âmbar, almofariz com camomila e funcho e bálsamo artesanal sobre mesa de madeira" />
+          <img src="assets/preparos-frascos.jpg" loading="lazy" decoding="async" alt="Frascos âmbar, almofariz com camomila e funcho e bálsamo artesanal sobre mesa de madeira" />
           <div class="photo-caption">Bloco I (Digestão &amp; Amargos) &middot; Bloco II (Inverno &amp; Vias Respiratórias) &middot; Bloco III (Calma, Sono &amp; Cuidados Externos).</div>
         </div>
 
@@ -921,10 +1106,20 @@
         </div>
       </div>
 
-      <!-- MÓDULO DE AVALIAÇÕES VERIFICADAS POSICIONADO ANTES DA OFERTA -->
-      <div class="reviews-box">
-        <strong>Avaliações de Leitores Verificados (Portugal)</strong>
-        <p>Em conformidade com a Diretiva Europeia (UE) 2019/2161 (Diretiva Omnibus), não publicamos testemunhos fictícios gerados por IA. Esta secção apresenta exclusivamente avaliações reais enviadas por compradores verificados após a descarga do Compêndio.</p>
+      <!-- COMPROMISSO DE TRANSPARÊNCIA EDITORIAL (CONFORMIDADE DIRETIVA UE 2019/2161) -->
+      <div class="trust-pillars">
+        <div class="trust-pillar">
+          <strong>1. Prévia Real Antes de Pagar</strong>
+          <p>Mostramos páginas reais do PDF e a Ficha N.º 01 completa acima para que avalie o rigor técnico e o acabamento editorial antes de decidir.</p>
+        </div>
+        <div class="trust-pillar">
+          <strong>2. Zero Testemunhos Fabricados</strong>
+          <p>Cumprimos a Diretiva Europeia (UE) 2019/2161: não inventamos comentários nem fotos falsas. Preferimos conquistar a sua confiança com transparência total.</p>
+        </div>
+        <div class="trust-pillar">
+          <strong>3. Risco Zero Durante 14 Dias</strong>
+          <p>Compra protegida pela Hotmart em MB WAY, Multibanco ou Cartão. Se o Compêndio não corresponder às expectativas, devolvemos 100% sem burocracia.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -958,7 +1153,10 @@
             </ul>
           </div>
           <!-- BOTÃO DE CHECKOUT 1: PLANO ESSENCIAL € 9,90 -->
-          <a href="https://pay.hotmart.com/Q108927104P" class="btn-basic" id="checkoutEssencial">Escolher Edição Essencial (€ 9,90)</a>
+          <div>
+            <a href="https://pay.hotmart.com/Q108927104P" class="btn-basic" id="checkoutEssencial">Escolher Edição Essencial (€ 9,90)</a>
+            <span class="btn-note">Checkout seguro Hotmart &bull; Envio imediato por e-mail</span>
+          </div>
         </article>
 
         <!-- PLANO 2: COMPLETO € 19,90 (ANCORADO COMO MAIS ESCOLHIDO) -->
@@ -970,6 +1168,7 @@
             <p class="plan-sub">Edição Completa em PDF A4 (56 páginas + Bónus)</p>
             <div class="plan-price">€ 19,90</div>
             <p class="plan-note">Pagamento único &middot; Tudo incluído sem extras</p>
+            <span class="plan-delta">Apenas +€ 10 pela versão integral com guia de compras em Portugal e bónus</span>
             <ul class="plan-list">
               <li class="ok"><strong>Tudo da Edição Essencial (Protocolo + 30 Fichas)</strong></li>
               <li class="ok"><strong>Caderno de Campo: Onde Comprar em Portugal</strong> (Continente, Celeiro, ervanárias e farmácias)</li>
@@ -981,7 +1180,10 @@
             </ul>
           </div>
           <!-- BOTÃO DE CHECKOUT 2: EDIÇÃO COMPLETA € 19,90 -->
-          <a href="https://pay.hotmart.com/H108927282S" class="btn-pro" id="checkoutCompleto">Descarregar Edição Completa (€ 19,90)</a>
+          <div>
+            <a href="https://pay.hotmart.com/H108927282S" class="btn-pro" id="checkoutCompleto">Descarregar Edição Completa (€ 19,90)</a>
+            <span class="btn-note">Checkout seguro Hotmart &bull; MB WAY, Multibanco ou Cartão</span>
+          </div>
         </article>
       </div>
 
@@ -995,7 +1197,7 @@
 
       <!-- GARANTIA EUROPEIA DE 14 DIAS COM SELO REAL -->
       <div class="guarantee-box">
-        <img class="guarantee-seal" src="assets/selo-14-dias.jpg" alt="Selo oficial de Garantia Europeia Incondicional de 14 Dias" />
+        <img class="guarantee-seal" src="assets/selo-14-dias.jpg" loading="lazy" decoding="async" alt="Selo oficial de Garantia Europeia Incondicional de 14 Dias" />
         <div>
           <h3>Garantia Incondicional de 14 Dias (Legislação Europeia)</h3>
           <p>Tanto na Edição Essencial (€ 9,90) como na Edição Completa (€ 19,90), dispõe de <strong>14 dias completos</strong> para avaliar o material. Se não ficar satisfeito, basta pedir o reembolso na plataforma ou para <strong>rpgbiel@gmail.com</strong> — devolvemos 100% do valor sem burocracia.</p>
@@ -1030,6 +1232,11 @@
         <summary>Este compêndio substitui medicação ou consulta médica?</summary>
         <p>Não. O material tem carácter estritamente educativo e informativo sobre tradição botânica doméstica. Não faz diagnósticos nem substitui o acompanhamento de um médico ou farmacêutico.</p>
       </details>
+
+      <div class="section-cta">
+        <a href="#planos" class="btn-hero">Escolher a Minha Edição Agora &uarr;</a>
+        <small>Acesso digital imediato em PDF &bull; Garantia Europeia Incondicional de 14 Dias</small>
+      </div>
     </div>
   </section>
 
@@ -1053,6 +1260,15 @@
       <button type="button" class="cookie-btn-ghost" onclick="openModal('modalPrivacidade')">Saber mais</button>
       <button type="button" class="cookie-btn" onclick="dismissCookies()">Compreendi</button>
     </div>
+  </div>
+
+  <!-- BARRA FIXA DISCRETA NO TELEMÓVEL -->
+  <div class="sticky-cta" id="stickyCta" aria-label="Atalho para escolher edição">
+    <div class="sticky-cta-info">
+      <strong>Compêndio PT-PT (PDF)</strong>
+      <span>Desde € 9,90 &bull; Garantia 14 dias</span>
+    </div>
+    <a href="#planos" class="sticky-cta-btn">Ver Edições</a>
   </div>
 
   <!-- LIGHTBOX PRÉVIA DE PÁGINAS DO PDF -->
@@ -1088,6 +1304,19 @@
   </div>
 
   <script>
+    let viewContentFired = false;
+    function fireViewContent() {
+      if (viewContentFired) return;
+      viewContentFired = true;
+      if (typeof fbq === 'function') {
+        fbq('track', 'ViewContent', {
+          content_name: 'Compendio Botica Caseira Portugal 2.0',
+          content_category: 'Ebook Botica PT-PT',
+          value: 19.90,
+          currency: 'EUR'
+        });
+      }
+    }
     function playVSL() {
       const video = document.getElementById('vslVideo');
       const overlay = document.getElementById('vslOverlay');
@@ -1095,6 +1324,7 @@
         video.controls = true;
         overlay.classList.add('hidden');
         video.play().catch(() => {});
+        fireViewContent();
       }
     }
     const vslVideo = document.getElementById('vslVideo');
@@ -1103,6 +1333,7 @@
         vslVideo.controls = true;
         const overlay = document.getElementById('vslOverlay');
         if (overlay) overlay.classList.add('hidden');
+        fireViewContent();
       });
     }
     function openLightbox(src, caption) {
@@ -1112,12 +1343,31 @@
         img.src = src;
         cap.textContent = caption;
         openModal('modalLightbox');
+        fireViewContent();
+      }
+    }
+    function updateStickyCta() {
+      const sticky = document.getElementById('stickyCta');
+      const hero = document.getElementById('topo');
+      const planos = document.getElementById('planos');
+      const cookie = document.getElementById('cookieBanner');
+      if (!sticky || !hero || !planos) return;
+      const cookieVisible = cookie && cookie.style.display !== 'none';
+      const heroRect = hero.getBoundingClientRect();
+      const planosRect = planos.getBoundingClientRect();
+      const pastHero = heroRect.bottom < 80;
+      const onPlans = planosRect.top < window.innerHeight * 0.85 && planosRect.bottom > 120;
+      if (pastHero && !onPlans && !cookieVisible) {
+        sticky.classList.add('visible');
+      } else {
+        sticky.classList.remove('visible');
       }
     }
     function dismissCookies() {
       const b = document.getElementById('cookieBanner');
       if (b) b.style.display = 'none';
       try { localStorage.setItem('botica_rgpd_ok', '1'); } catch (e) {}
+      updateStickyCta();
     }
     try {
       if (localStorage.getItem('botica_rgpd_ok') === '1') {
@@ -1133,6 +1383,23 @@
       const m = document.getElementById(id);
       if (m) m.classList.remove('open');
     }
+    if ('IntersectionObserver' in window) {
+      const target = document.getElementById('planos') || document.getElementById('interior');
+      if (target) {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              fireViewContent();
+              obs.disconnect();
+            }
+          });
+        }, { threshold: 0.15 });
+        obs.observe(target);
+      }
+    }
+    window.addEventListener('scroll', updateStickyCta, { passive: true });
+    window.addEventListener('resize', updateStickyCta, { passive: true });
+    updateStickyCta();
     (function setupCheckoutTracking() {
       const qs = window.location.search;
       const plans = [
